@@ -21,3 +21,5 @@ Empujar referencias no crea commits nuevos, así que ambos sentidos terminan sin
 - **CI:** workflow `Probar (Java + .NET)` en verde.
 
 Nota: si los pipelines de GitLab muestran `ci_quota_exceeded` (cuota de minutos agotada), no es un fallo del código: el job `mirror-a-github` está definido y funcionará cuando haya minutos; mientras tanto el espejo GitLab → GitHub queda cubierto por el job programado de GitHub Actions y, en local, por `scripts/mirror_sync.sh`.
+
+<!-- Prueba GitLab->GitHub: este comentario se añadió con un commit directo en GitLab (13-12-2026). Si aparece en GitHub, el espejo GL->GH funciona. -->
