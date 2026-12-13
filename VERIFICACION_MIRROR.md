@@ -23,3 +23,14 @@ Empujar referencias no crea commits nuevos, así que ambos sentidos terminan sin
 Nota: si los pipelines de GitLab muestran `ci_quota_exceeded` (cuota de minutos agotada), no es un fallo del código: el job `mirror-a-github` está definido y funcionará cuando haya minutos; mientras tanto el espejo GitLab → GitHub queda cubierto por el job programado de GitHub Actions y, en local, por `scripts/mirror_sync.sh`.
 
 <!-- Prueba GitLab->GitHub: este comentario se añadió con un commit directo en GitLab (13-12-2026). Si aparece en GitHub, el espejo GL->GH funciona. -->
+
+## Resultado de la verificación (13-12-2026)
+
+- **GitHub → GitLab: ✅ FUNCIONA.** El workflow `Mirror GitHub -> GitLab` (run en verde, paso «Reflejar en GitLab» ejecutado) reflejó `main` en GitLab; `git ls-remote` mostró el mismo SHA en ambos lados.
+- **GitLab → GitHub: ✅ FUNCIONA.** El commit directo en GitLab (`c71367c…`, el comentario HTML de arriba) se reflejó en GitHub con el job programado `Espejo GitLab -> GitHub (programado)` lanzado manualmente como prueba; run en verde y mismo SHA (`c71367c…`) en ambos lados, con la línea presente en GitHub.
+- **CI en GitHub: ✅** workflow `Probar (Java + .NET)` en verde en `main` y en `v1.0.0`.
+- **Tokens:** secreto `GITLAB_MIRROR_TOKEN` en GitHub (token de proyecto de GitLab `BENDER_5000/paginas-amarillas-lidl-madrid`, scopes `api` + `write_repository`, válido hasta el 2027-12-13) y variable `GITHUB_TOKEN` enmascarada en GitLab CI.
+
+### Incidencia corregida durante la configuración
+
+La primera creación del token de proyecto de GitLab falló (`scopes is missing`) por pasar los scopes como parámetros repetidos `scopes[]=` con `glab api -f`; el secreto quedó fijado vacío en un primer intento. Se corrigió creando el token enviando el cuerpo en JSON (`{"scopes":["api","write_repository"]}`), se volvió a fijar el secreto con el token válido y se verificó contra la API de GitLab antes de repetir la prueba del espejo, que entonces pasó.
