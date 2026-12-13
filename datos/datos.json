@@ -17,7 +17,9 @@
       "web": "https://atencion-al-cliente.lidl.es/SelfServiceES/s/",
       "horario": "Consultar el horario en el portal de ayuda oficial",
       "notas": "Lidl centraliza la atención telefónica en el 900 958 311 (llamada gratuita dentro de España, según el aviso legal oficial). El aviso legal publica el correo como «atención.cliente@lidl.es» (con acento en la web oficial); aquí va escrito sin acento, la forma habitual. No se publica teléfono directo de cada tienda.",
-      "palabrasClave": "atencion cliente telefono central contacto ayuda 900958311 pedidos devoluciones lidl espana"
+      "palabrasClave": "atencion cliente telefono central contacto ayuda 900958311 pedidos devoluciones lidl espana",
+      "email_verificacion": "ok_mx",
+      "linkedin": "https://www.linkedin.com/company/lidl-espana"
     },
     {
       "id": "buscador-tiendas-lidl",
@@ -33,7 +35,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/",
       "horario": "Consultar el horario de cada tienda en su ficha oficial",
       "notas": "Este programa incluye una copia local de ese directorio (consultada el 13-12-2026). Si tu tienda no aparece o ha cambiado de horario, prevalece la web oficial.",
-      "palabrasClave": "buscador tiendas localizador directorio oficial todas tiendas españa mapa"
+      "palabrasClave": "buscador tiendas localizador directorio oficial todas tiendas españa mapa",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "empleo-lidl-espana",
@@ -49,7 +53,9 @@
       "web": "https://empleo.lidl.es/es/index.htm",
       "horario": "",
       "notas": "Ofertas de empleo oficiales de Lidl en España.",
-      "palabrasClave": "empleo trabajo ofertas curriculum trabaja rrhh contratacion"
+      "palabrasClave": "empleo trabajo ofertas curriculum trabaja rrhh contratacion",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "sede-central-lidl-supermercados",
@@ -65,7 +71,9 @@
       "web": "https://empresa.lidl.es/",
       "horario": "",
       "notas": "Datos identificativos publicados en el aviso legal oficial de lidl.es.",
-      "palabrasClave": "sede central headquarters domicilio social montcada reixac barcelona granja supermercados sau empresa"
+      "palabrasClave": "sede central headquarters domicilio social montcada reixac barcelona granja supermercados sau empresa",
+      "email_verificacion": "ok_mx",
+      "linkedin": "https://www.linkedin.com/company/lidl-espana"
     },
     {
       "id": "sala-de-prensa-lidl",
@@ -81,7 +89,9 @@
       "web": "https://empresa.lidl.es/sala-de-prensa",
       "horario": "",
       "notas": "Canal oficial de comunicación corporativa de Lidl España.",
-      "palabrasClave": "prensa comunicacion corporativa sala prensa media empresa"
+      "palabrasClave": "prensa comunicacion corporativa sala prensa media empresa",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05030",
@@ -97,7 +107,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/alcala-de-henares/",
       "horario": "Lunes a sábado 09:00–21:30; domingo cerrado",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05030 Alcalá de Henares-Avda. Madrid Alcalá de Henares 28802 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05030 Alcalá de Henares-Avda. Madrid Alcalá de Henares 28802 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es00508",
@@ -113,7 +125,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/alcala-de-henares/",
       "horario": "Lunes a sábado 09:00–22:00; domingo 09:00–22:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES00508 Alcalá de Henares-Dehesa Alcalá de Henares 28805 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES00508 Alcalá de Henares-Dehesa Alcalá de Henares 28805 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05093",
@@ -129,7 +143,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/alcala-de-henares/",
       "horario": "Lunes a sábado 09:00–21:30; domingo cerrado",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05093 Alcalá de Henares-(FD)-Non Food Restanten Alcalá de Henares 28802 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05093 Alcalá de Henares-(FD)-Non Food Restanten Alcalá de Henares 28802 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05088",
@@ -145,7 +161,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/alcala-de-henares/",
       "horario": "Lunes a sábado 09:00–21:30; domingo cerrado",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05088 Alcalá de Henares-Octavio Paz Alcalá de Henares 28801 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05088 Alcalá de Henares-Octavio Paz Alcalá de Henares 28801 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05117",
@@ -161,7 +179,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/alcala-de-henares/",
       "horario": "Lunes a sábado 09:00–21:30; domingo cerrado",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05117 Alcalá de Henares-Vía Complutense Alcalá de Henares 28805 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05117 Alcalá de Henares-Vía Complutense Alcalá de Henares 28805 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05051",
@@ -177,7 +197,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/alcobendas/c-ramon-y-cajal-1/",
       "horario": "Lunes a sábado 09:00–21:30; domingo cerrado",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05051 Alcobendas Alcobendas 28100 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05051 Alcobendas Alcobendas 28100 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05095",
@@ -193,7 +215,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/alcorcon/",
       "horario": "Lunes a sábado 09:00–22:00; domingo 09:00–22:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05095 Alcorcón-Alcora Plaza Alcorcón 28922 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05095 Alcorcón-Alcora Plaza Alcorcón 28922 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05061",
@@ -209,7 +233,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/alcorcon/",
       "horario": "Lunes a sábado 08:00–22:00; domingo 08:00–22:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05061 Alcorcón-Rivota Alcorcón 28922 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05061 Alcorcón-Rivota Alcorcón 28922 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05013",
@@ -225,7 +251,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/aranjuez/",
       "horario": "Lunes a sábado 09:00–21:30; domingo cerrado",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05013 Aranjuez-Gonzalo Chacón Aranjuez 28300 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05013 Aranjuez-Gonzalo Chacón Aranjuez 28300 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05158",
@@ -241,7 +269,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/aranjuez/",
       "horario": "Lunes a sábado 09:00–22:00; domingo 09:00–22:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05158 Aranjuez-Patrimonio Mundial Aranjuez 28300 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05158 Aranjuez-Patrimonio Mundial Aranjuez 28300 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es00562",
@@ -257,7 +287,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/arganda-del-rey/camino-de-la-carrera-toledana-s-n/",
       "horario": "Lunes a sábado 09:00–21:30; domingo cerrado",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES00562 Arganda del Rey Arganda del Rey 28500 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES00562 Arganda del Rey Arganda del Rey 28500 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05018",
@@ -273,7 +305,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/arroyomolinos/c-marbella-74/",
       "horario": "Lunes a sábado 09:00–21:30; domingo 09:00–15:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05018 Arroyomolinos Arroyomolinos 28939 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05018 Arroyomolinos Arroyomolinos 28939 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05072",
@@ -289,7 +323,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/boadilla-del-monte/c-francisco-grande-covian/",
       "horario": "Lunes a sábado 09:00–21:30; domingo cerrado",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05072 Boadilla del Monte Boadilla del Monte 28669 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05072 Boadilla del Monte Boadilla del Monte 28669 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es00584",
@@ -305,7 +341,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/collado-villalba/c-rincon-de-las-eras-s-n/",
       "horario": "Lunes a sábado 09:00–22:00; domingo 09:00–22:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES00584 Villalba Collado Villalba 28400 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES00584 Villalba Collado Villalba 28400 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05118",
@@ -321,7 +359,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/colmenar-viejo/avenida-del-prado-bastero-s-n/",
       "horario": "Lunes a sábado 09:00–21:30; domingo cerrado",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05118 Colmenar Viejo Colmenar Viejo 28770 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05118 Colmenar Viejo Colmenar Viejo 28770 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05068",
@@ -337,7 +377,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/coslada/",
       "horario": "Lunes a sábado 09:00–21:30; domingo 09:00–20:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05068 Coslada-Avda. España Coslada 28822 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05068 Coslada-Avda. España Coslada 28822 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05047",
@@ -353,7 +395,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/coslada/",
       "horario": "Lunes a sábado 09:00–21:30; domingo cerrado",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05047 Coslada-Avda. San Pablo Coslada 28823 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05047 Coslada-Avda. San Pablo Coslada 28823 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05121",
@@ -369,7 +413,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/fuenlabrada/",
       "horario": "Lunes a sábado 09:00–21:30; domingo 09:00–21:30",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05121 Fuenlabrada-Luis Sauquillo Fuenlabrada 28944 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05121 Fuenlabrada-Luis Sauquillo Fuenlabrada 28944 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05025",
@@ -385,7 +431,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/fuenlabrada/",
       "horario": "Lunes a sábado 08:00–21:30; domingo cerrado",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05025 Fuenlabrada-Vivero Fuenlabrada 28942 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05025 Fuenlabrada-Vivero Fuenlabrada 28942 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05129",
@@ -401,7 +449,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/galapagar/c-vicente-guillen-zamorano-s-n/",
       "horario": "Lunes a sábado 09:00–21:30; domingo cerrado",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05129 Galapagar-P.I. Los Llanos Galapagar 28260 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05129 Galapagar-P.I. Los Llanos Galapagar 28260 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05078",
@@ -417,7 +467,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/getafe/",
       "horario": "Lunes a sábado 09:00–21:30; domingo cerrado",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05078 Getafe-El Rosón Getafe 28904 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05078 Getafe-El Rosón Getafe 28904 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05135",
@@ -433,7 +485,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/getafe/",
       "horario": "Lunes a sábado 09:00–22:00; domingo 09:00–22:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05135 Getafe-Imagina Getafe 28906 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05135 Getafe-Imagina Getafe 28906 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05080",
@@ -449,7 +503,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/las-rozas-de-madrid/avda-marie-curie-s-n/",
       "horario": "Lunes a sábado 09:00–21:30; domingo cerrado",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05080 Las Rozas de Madrid-Marie Curie Las Rozas de Madrid 28232 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05080 Las Rozas de Madrid-Marie Curie Las Rozas de Madrid 28232 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05154",
@@ -465,7 +521,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/leganes/",
       "horario": "Lunes a sábado 09:00–21:30; domingo 09:00–21:30",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05154 Leganés-Fuente de la Teja Leganés 28914 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05154 Leganés-Fuente de la Teja Leganés 28914 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05113",
@@ -481,7 +539,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/leganes/",
       "horario": "Lunes a sábado 09:00–21:30; domingo cerrado",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05113 Leganés-Norte Leganés 28919 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05113 Leganés-Norte Leganés 28919 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05108",
@@ -497,7 +557,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/leganes/",
       "horario": "Lunes a sábado 09:00–21:30; domingo cerrado",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05108 Leganés-Paseo de la Ermita Leganés 28918 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05108 Leganés-Paseo de la Ermita Leganés 28918 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05139",
@@ -513,7 +575,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/leganes/",
       "horario": "Lunes a sábado 09:00–21:30; domingo 09:00–21:30",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05139 Leganés-Rey Pastor Leganés 28914 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05139 Leganés-Rey Pastor Leganés 28914 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05137",
@@ -529,7 +593,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/madrid/",
       "horario": "Lunes a sábado 09:00–22:00; domingo 09:00–22:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05137 Mad-Alcántara Madrid 28006 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05137 Mad-Alcántara Madrid 28006 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05122",
@@ -545,7 +611,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/madrid/",
       "horario": "Lunes a sábado 09:00–22:00; domingo 09:00–22:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05122 Mad-Aluche Madrid 28024 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05122 Mad-Aluche Madrid 28024 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es00580",
@@ -561,7 +629,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/madrid/",
       "horario": "Lunes a sábado 09:00–22:00; domingo 09:00–22:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES00580 Mad-Andalucía Madrid 28041 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES00580 Mad-Andalucía Madrid 28041 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05057",
@@ -577,7 +647,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/madrid/",
       "horario": "Lunes a sábado 09:00–22:00; domingo 09:00–22:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05057 Mad-Avda. de la Aviación Madrid 28054 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05057 Mad-Avda. de la Aviación Madrid 28054 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05091",
@@ -593,7 +665,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/madrid/",
       "horario": "Lunes a sábado 09:00–22:00; domingo cerrado",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05091 Mad-Avda. Mediterráneo Madrid 28007 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05091 Mad-Avda. Mediterráneo Madrid 28007 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es00514",
@@ -609,7 +683,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/madrid/",
       "horario": "Lunes a sábado 09:00–22:00; domingo 09:00–15:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES00514 Mad-Bravo Murillo Madrid 28003 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES00514 Mad-Bravo Murillo Madrid 28003 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05114",
@@ -625,7 +701,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/madrid/",
       "horario": "Lunes a sábado 09:00–22:00; domingo 09:00–20:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05114 Mad-Bucaramanga Madrid 28033 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05114 Mad-Bucaramanga Madrid 28033 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es00585",
@@ -641,7 +719,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/madrid/",
       "horario": "Lunes a sábado 09:00–21:30; domingo cerrado",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES00585 Mad-Canillejas Madrid 28022 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES00585 Mad-Canillejas Madrid 28022 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05045",
@@ -657,7 +737,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/madrid/",
       "horario": "Lunes a sábado 09:00–22:00; domingo 09:00–22:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05045 Mad-Carabanchel Madrid 28044 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05045 Mad-Carabanchel Madrid 28044 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05079",
@@ -673,7 +755,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/madrid/",
       "horario": "Lunes a sábado 09:00–22:00; domingo 09:00–22:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05079 Mad-Cartagena Madrid 28028 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05079 Mad-Cartagena Madrid 28028 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es00553",
@@ -689,7 +773,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/madrid/",
       "horario": "Lunes a sábado 09:00–22:00; domingo 09:00–15:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES00553 Mad-Cuatro Caminos Madrid 28020 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES00553 Mad-Cuatro Caminos Madrid 28020 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05116",
@@ -705,7 +791,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/madrid/",
       "horario": "Lunes a sábado 09:00–23:00; domingo 09:00–23:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05116 Mad-Fuencarral Madrid 28004 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05116 Mad-Fuencarral Madrid 28004 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05125",
@@ -721,7 +809,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/madrid/",
       "horario": "Lunes a sábado 09:00–22:00; domingo 09:00–22:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05125 Mad-Galería Quintana Madrid 28027 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05125 Mad-Galería Quintana Madrid 28027 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es00569",
@@ -737,7 +827,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/madrid/",
       "horario": "Lunes a sábado 09:00–22:00; domingo 09:00–22:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES00569 Mad-García Noblejas Madrid 28037 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES00569 Mad-García Noblejas Madrid 28037 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05110",
@@ -753,7 +845,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/madrid/",
       "horario": "Lunes a sábado 09:00–22:00; domingo 09:00–22:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05110 Mad-Guzmán el Bueno Madrid 28015 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05110 Mad-Guzmán el Bueno Madrid 28015 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05076",
@@ -769,7 +863,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/madrid/",
       "horario": "Lunes a sábado 10:00–22:00; domingo 10:00–22:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05076 Mad-Islazul Madrid 28919 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05076 Mad-Islazul Madrid 28919 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05103",
@@ -785,7 +881,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/madrid/",
       "horario": "Lunes a sábado 09:00–22:00; domingo 09:00–15:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05103 Mad-La Catalana Madrid 28032 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05103 Mad-La Catalana Madrid 28032 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05162",
@@ -801,7 +899,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/madrid/",
       "horario": "Lunes a sábado 09:00–22:00; domingo 09:00–22:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05162 Mad-Las Mercedes Madrid 28022 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05162 Mad-Las Mercedes Madrid 28022 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05090",
@@ -817,7 +917,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/madrid/",
       "horario": "Lunes a sábado 09:00–21:30; domingo cerrado",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05090 Mad-Lezama Madrid 28034 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05090 Mad-Lezama Madrid 28034 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05109",
@@ -833,7 +935,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/madrid/",
       "horario": "Lunes a sábado 09:00–22:00; domingo 09:00–22:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05109 Mad-Marcelo Usera Madrid 28026 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05109 Mad-Marcelo Usera Madrid 28026 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05115",
@@ -849,7 +953,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/madrid/",
       "horario": "Lunes a sábado 09:00–22:00; domingo 09:00–22:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05115 Mad-Mercado de San Blas Madrid 28037 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05115 Mad-Mercado de San Blas Madrid 28037 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05161",
@@ -865,7 +971,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/madrid/",
       "horario": "Lunes a sábado 09:00–22:00; domingo 09:00–22:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05161 Mad-Mercado de Torrijos Madrid 28001 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05161 Mad-Mercado de Torrijos Madrid 28001 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05097",
@@ -881,7 +989,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/madrid/",
       "horario": "Lunes a sábado 09:00–22:00; domingo 09:00–22:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05097 Mad-Mercado La Elipa Madrid 28017 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05097 Mad-Mercado La Elipa Madrid 28017 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05073",
@@ -897,7 +1007,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/madrid/",
       "horario": "Lunes a sábado 09:00–22:00; domingo 09:00–22:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05073 Mad-Mercado Tetuán Madrid 28039 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05073 Mad-Mercado Tetuán Madrid 28039 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es00530",
@@ -913,7 +1025,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/madrid/",
       "horario": "Lunes a sábado 09:00–22:00; domingo cerrado",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES00530 Mad-Narciso Serra Madrid 28007 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES00530 Mad-Narciso Serra Madrid 28007 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es00515",
@@ -929,7 +1043,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/madrid/",
       "horario": "Lunes a sábado 09:00–22:00; domingo 09:00–22:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES00515 Mad-Oca Madrid 28025 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES00515 Mad-Oca Madrid 28025 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es00548",
@@ -945,7 +1061,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/madrid/",
       "horario": "Lunes a sábado 09:00–22:00; domingo 09:00–22:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES00548 Mad-Pablo Neruda Madrid 28018 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES00548 Mad-Pablo Neruda Madrid 28018 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05150",
@@ -961,7 +1079,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/madrid/",
       "horario": "Lunes a sábado 09:00–22:00; domingo 09:00–22:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05150 Mad-Pasillo Verde Madrid 28005 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05150 Mad-Pasillo Verde Madrid 28005 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05026",
@@ -977,7 +1097,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/madrid/",
       "horario": "Lunes a sábado 09:30–21:30; domingo cerrado",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05026 Mad-PAU Vallecas (FD)-Non Food Restanten Madrid 28051 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05026 Mad-PAU Vallecas (FD)-Non Food Restanten Madrid 28051 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es00540",
@@ -993,7 +1115,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/madrid/",
       "horario": "Lunes a sábado 08:00–22:00; domingo 09:00–20:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES00540 Mad-Pavones Madrid 28030 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES00540 Mad-Pavones Madrid 28030 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05087",
@@ -1009,7 +1133,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/madrid/",
       "horario": "Lunes a sábado 08:00–22:00; domingo 08:00–22:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05087 Mad-Pelícano Madrid 28025 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05087 Mad-Pelícano Madrid 28025 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05123",
@@ -1025,7 +1151,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/madrid/",
       "horario": "Lunes a sábado 09:00–22:00; domingo 09:00–22:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05123 Mad-Peña Gorbea Madrid 28053 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05123 Mad-Peña Gorbea Madrid 28053 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05005",
@@ -1041,7 +1169,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/madrid/",
       "horario": "Lunes a sábado 09:00–22:00; domingo 09:00–22:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05005 Mad-Puente de Praga Madrid 28019 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05005 Mad-Puente de Praga Madrid 28019 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05055",
@@ -1057,7 +1187,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/madrid/",
       "horario": "Lunes a sábado 08:00–23:00; domingo 09:00–22:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05055 Mad-Ronda Valencia Madrid 28012 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05055 Mad-Ronda Valencia Madrid 28012 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05160",
@@ -1073,7 +1205,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/madrid/",
       "horario": "Lunes a sábado 09:00–22:00; domingo 09:00–22:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05160 Mad-San Bernardo Madrid 28015 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05160 Mad-San Bernardo Madrid 28015 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05130",
@@ -1089,7 +1223,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/madrid/",
       "horario": "Lunes a sábado 08:00–22:00; domingo 08:00–22:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05130 Mad-Santa Petronila Madrid 28021 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05130 Mad-Santa Petronila Madrid 28021 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es00556",
@@ -1105,7 +1241,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/madrid/",
       "horario": "Lunes a sábado 09:00–22:00; domingo 09:00–15:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES00556 Mad-Sierra Toledana Madrid 28038 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES00556 Mad-Sierra Toledana Madrid 28038 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05094",
@@ -1121,7 +1259,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/madrid/",
       "horario": "Lunes a sábado 09:00–22:00; domingo 09:00–22:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05094 Mad-Sinesio Delgado Madrid 28029 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05094 Mad-Sinesio Delgado Madrid 28029 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05096",
@@ -1137,7 +1277,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/madrid/",
       "horario": "Lunes a sábado 09:00–22:00; domingo 09:00–22:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05096 Mad-Soria Madrid 28005 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05096 Mad-Soria Madrid 28005 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05002",
@@ -1153,7 +1295,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/madrid/",
       "horario": "Lunes a sábado 09:00–22:00; domingo cerrado",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05002 Mad-Suero de Quiñones Madrid 28002 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05002 Mad-Suero de Quiñones Madrid 28002 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es00549",
@@ -1169,7 +1313,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/madrid/",
       "horario": "Lunes a sábado 09:00–22:00; domingo cerrado",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES00549 Mad-Tirso Molina Madrid 28012 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES00549 Mad-Tirso Molina Madrid 28012 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05106",
@@ -1185,7 +1331,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/madrid/",
       "horario": "Lunes a sábado 09:00–22:00; domingo 09:00–22:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05106 Mad-Valdebebas Madrid 28055 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05106 Mad-Valdebebas Madrid 28055 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05042",
@@ -1201,7 +1349,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/madrid/",
       "horario": "Lunes a sábado 09:00–22:00; domingo 09:00–22:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05042 Mad-Villa de Vallecas Madrid 28031 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05042 Mad-Villa de Vallecas Madrid 28031 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es00561",
@@ -1217,7 +1367,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/madrid/",
       "horario": "Lunes a sábado 09:00–22:00; domingo 09:00–22:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES00561 Mad-Vía Carpetana Madrid 28047 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES00561 Mad-Vía Carpetana Madrid 28047 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05126",
@@ -1233,7 +1385,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/madrid/",
       "horario": "Lunes a sábado 09:00–22:00; domingo 09:00–22:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05126 Mad-Yébenes Madrid 28047 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05126 Mad-Yébenes Madrid 28047 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es00563",
@@ -1249,7 +1403,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/madrid/",
       "horario": "Lunes a sábado 09:00–22:00; domingo 09:00–22:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES00563 Mad-Áncora Madrid 28045 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES00563 Mad-Áncora Madrid 28045 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es00565",
@@ -1265,7 +1421,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/majadahonda/",
       "horario": "Lunes a sábado 09:00–22:00; domingo 09:00–22:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES00565 Majadahonda Majadahonda 28222 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES00565 Majadahonda Majadahonda 28222 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05101",
@@ -1281,7 +1439,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/majadahonda/",
       "horario": "Lunes a sábado 09:00–22:00; domingo 09:00–22:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05101 Majadahonda-Ctra. Boadilla Majadahonda 28220 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05101 Majadahonda-Ctra. Boadilla Majadahonda 28220 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es00596",
@@ -1297,7 +1457,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/mejorada-del-campo/c-duraton-3/",
       "horario": "Lunes a sábado 09:00–21:30; domingo cerrado",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES00596 Mejorada del Campo Mejorada del Campo 28840 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES00596 Mejorada del Campo Mejorada del Campo 28840 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05084",
@@ -1313,7 +1475,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/mostoles/",
       "horario": "Lunes a sábado 08:00–21:30; domingo cerrado",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05084 Móstoles-Alfonso XII Móstoles 28938 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05084 Móstoles-Alfonso XII Móstoles 28938 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05119",
@@ -1329,7 +1493,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/mostoles/",
       "horario": "Lunes a sábado 09:00–21:30; domingo 09:00–21:30",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05119 Móstoles-El Soto Móstoles 28935 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05119 Móstoles-El Soto Móstoles 28935 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05041",
@@ -1345,7 +1511,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/mostoles/",
       "horario": "Lunes a sábado 09:00–21:30; domingo 09:00–15:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05041 Móstoles-Prado Regordoño Móstoles 28936 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05041 Móstoles-Prado Regordoño Móstoles 28936 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05120",
@@ -1361,7 +1529,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/navalcarnero/c-de-la-constitucion-154/",
       "horario": "Lunes a sábado 09:00–21:30; domingo 09:00–21:30",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05120 Navalcarnero-C/ Constitución Navalcarnero 28600 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05120 Navalcarnero-C/ Constitución Navalcarnero 28600 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05038",
@@ -1377,7 +1547,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/parla/",
       "horario": "Lunes a sábado 09:00–21:30; domingo cerrado",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05038 Parla-Cerro del Rubal Parla 28983 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05038 Parla-Cerro del Rubal Parla 28983 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es00577",
@@ -1393,7 +1565,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/parla/",
       "horario": "Lunes a sábado 09:00–21:30; domingo 09:00–21:30",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES00577 Parla-La Fuente Parla 28981 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES00577 Parla-La Fuente Parla 28981 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05170",
@@ -1409,7 +1583,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/pinto/",
       "horario": "Lunes a sábado 09:00–22:00; domingo 09:00–22:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05170 Pinto-CC Plaza Éboli Pinto 28320 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05170 Pinto-CC Plaza Éboli Pinto 28320 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05016",
@@ -1425,7 +1601,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/pinto/",
       "horario": "Lunes a sábado 09:30–21:30; domingo cerrado",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05016 Pinto-Tenería (FD)-Non Food Restanten Pinto 28320 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05016 Pinto-Tenería (FD)-Non Food Restanten Pinto 28320 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05107",
@@ -1441,7 +1619,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/rivas-vaciamadrid/c-marie-curie-2/",
       "horario": "Lunes a sábado 09:00–22:00; domingo 09:00–22:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05107 Rivas Vaciamadrid-Marie Curie Rivas-Vaciamadrid 28529 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05107 Rivas Vaciamadrid-Marie Curie Rivas-Vaciamadrid 28529 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05128",
@@ -1457,7 +1637,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/san-agustin-de-guadalix/ctra-n-1-km-34-local-21-c/",
       "horario": "Lunes a sábado 09:00–21:30; domingo cerrado",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05128 San Agustín de Guadalix San Agustín de Guadalix 28750 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05128 San Agustín de Guadalix San Agustín de Guadalix 28750 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es00570",
@@ -1473,7 +1655,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/san-lorenzo-del-escorial/c-las-pozas-138/",
       "horario": "Lunes a sábado 09:00–22:00; domingo 09:00–22:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES00570 El Escorial San Lorenzo del Escorial 28200 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES00570 El Escorial San Lorenzo del Escorial 28200 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05100",
@@ -1489,7 +1673,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/san-sebastian-de-los-reyes/",
       "horario": "Lunes a sábado 09:00–21:30; domingo cerrado",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05100 San Sebastián de los Reyes-Avda. de Tenerife San Sebastián de los Reyes 28703 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05100 San Sebastián de los Reyes-Avda. de Tenerife San Sebastián de los Reyes 28703 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05086",
@@ -1505,7 +1691,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/san-sebastian-de-los-reyes/",
       "horario": "Lunes a sábado 09:00–21:30; domingo cerrado",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05086 San Sebastián de los Reyes-Tempranales San Sebastián de los Reyes 28701 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05086 San Sebastián de los Reyes-Tempranales San Sebastián de los Reyes 28701 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es00581",
@@ -1521,7 +1709,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/torrejon-de-ardoz/",
       "horario": "Lunes a sábado 09:00–22:00; domingo 09:00–20:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES00581 Torrejón-Avda. Constitución Torrejón de Ardoz 28850 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES00581 Torrejón-Avda. Constitución Torrejón de Ardoz 28850 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es00597",
@@ -1537,7 +1727,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/torrejon-de-ardoz/",
       "horario": "Lunes a sábado 09:00–22:00; domingo 09:00–15:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES00597 Torrejón-Ctra. Loeches Torrejón de Ardoz 28850 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES00597 Torrejón-Ctra. Loeches Torrejón de Ardoz 28850 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05104",
@@ -1553,7 +1745,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/torrejon-de-ardoz/",
       "horario": "Lunes a sábado 10:00–22:00; domingo 11:00–22:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05104 Torrejón-Oasiz Torrejón de Ardoz 28850 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05104 Torrejón-Oasiz Torrejón de Ardoz 28850 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05085",
@@ -1569,7 +1763,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/torrelodones/c-luarca-5/",
       "horario": "Lunes a sábado 09:00–21:30; domingo cerrado",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05085 Torrelodones-Luarca Torrelodones 28250 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05085 Torrelodones-Luarca Torrelodones 28250 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05089",
@@ -1585,7 +1781,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/tres-cantos/avda-de-los-artesanos-56/",
       "horario": "Lunes a sábado 09:00–22:00; domingo 09:00–22:00",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05089 Tres Cantos-Fragua Tres Cantos 28760 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05089 Tres Cantos-Fragua Tres Cantos 28760 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05105",
@@ -1601,7 +1799,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/valdemoro/c-gaspar-bravo-de-sobremonte-8/",
       "horario": "Lunes a sábado 09:00–21:30; domingo cerrado",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05105 Valdemoro-El Toro Valdemoro 28341 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05105 Valdemoro-El Toro Valdemoro 28341 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05151",
@@ -1617,7 +1817,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/villalbilla/plaza-mariano-jose-de-larra-s-n/",
       "horario": "Lunes a sábado 09:00–21:30; domingo cerrado",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05151 Villalbilla-Los Hueros Villalbilla 28810 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05151 Villalbilla-Los Hueros Villalbilla 28810 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "lidl-es05111",
@@ -1633,7 +1835,9 @@
       "web": "https://www.lidl.es/s/es-ES/tiendas/villaviciosa-de-odon/calle-berlin-2/",
       "horario": "Lunes a sábado 09:00–21:30; domingo cerrado",
       "notas": "Lidl no publica teléfono directo de tienda: para consultas, el teléfono central de atención al cliente es 900 958 311. Ficha oficial de la localidad en la web indicada.",
-      "palabrasClave": "lidl tienda supermercado ES05111 Villaviciosa de Odón Villaviciosa de Odón 28670 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid"
+      "palabrasClave": "lidl tienda supermercado ES05111 Villaviciosa de Odón Villaviciosa de Odón 28670 Comunidad de Madrid persona referencia encargado tienda lidl madrid comunidad madrid",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     }
   ]
 }
